@@ -27,20 +27,26 @@ Designed and configured a two-site enterprise WAN connecting Headquarters (`R1-H
 ### 1. OSPF Neighbor Adjacencies & Routing Tables
 **HQ Router (`R1-HQ`):**
 ![R1 OSPF Neighbor](R1_OSPF_neighbor.png)
+
 ![R1 IP Route](R1_IP_Route.png)
 
 **Branch Router (`R2-Branch`):**
 ![R2 OSPF Neighbor](R2_OSPF_neighbor.png)
+
 ![R2 IP Route](R2_IP_Route.png)
 
 ### 2. Switch VLAN & Interface Verification
 **HQ Switch (`SW1-HQ`):**
 ![S1 VLAN Brief](S1_VLAN_Brief.png)
+
 ![S1 Interfaces Brief](S1_Interfaces_Brief.png)
 
 **Branch Switch (`SW2-Branch`):**
+
 ![S2 VLAN Brief](S2_VLAN_Brief.png)
+
 ![S2 Interface Brief](S2_Interface_Brief.png)
 
 ### 3. End-to-End Cross-Site Ping (`PC0` → `PC2`)
+
 ![End-to-End Ping](Ping_PC0_to_PC2.png)
