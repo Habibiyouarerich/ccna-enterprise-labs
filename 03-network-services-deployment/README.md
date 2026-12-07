@@ -47,4 +47,5 @@ Designed and deployed a core enterprise edge infrastructure on a **Cisco 2911 Ro
 ![NTP Status](Ntp_status.png)
 
 ![Syslog Status](Logging.png)
-EOF
+
+![SSH_Verification](SSHV2.png)
