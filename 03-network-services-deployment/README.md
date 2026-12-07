@@ -48,4 +48,6 @@ Designed and deployed a core enterprise edge infrastructure on a **Cisco 2911 Ro
 
 ![Syslog Status](Logging.png)
 
+### 4. SSH Verification
+
 ![SSH_Verification](SSHV2.png)
