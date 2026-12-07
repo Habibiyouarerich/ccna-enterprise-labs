@@ -26,25 +26,25 @@ Designed and deployed a core enterprise edge infrastructure on a **Cisco 2911 Ro
 
 ### 1. NAT/PAT Overload Translations & Statistics
 
-![NAT Translations](nat_translations.png)
+![NAT Translations](R1_NAT_Translations.png)
 
-![NAT Statistics](nat_statistics.png)
+![NAT Statistics](R1_NAT_Statistics.png)
 
 ### 2. DHCP Server Bindings & Client IP Configuration
 
-![DHCP Bindings](dhcp_binding.png)
+![DHCP Bindings](DHCP_Binding.png)
 
-![Client ipconfig](client_ipconfig.png)
+![Client ipconfig](IP_all.png)
 
 ### 3. DNS Resolution (`nslookup`) & External Connectivity
 
-![DNS nslookup](nslookup_test.png)
+![DNS nslookup](nslookup.png)
 
-![Outbound Ping](ping_wan.png)
+![Outbound Ping](ping.png)
 
 ### 4. NTP Synchronization & Remote Syslog Forwarding
 
-![NTP Status](ntp_status.png)
+![NTP Status](Ntp_status.png)
 
-![Syslog Status](syslog_status.png)
+![Syslog Status](Loggin.png)
 EOF
