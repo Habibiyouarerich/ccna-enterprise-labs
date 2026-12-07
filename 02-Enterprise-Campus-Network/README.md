@@ -24,24 +24,24 @@ Designed and deployed a three-tier redundant campus switching architecture featu
 
 ### 1. LACP EtherChannel Summary (`Core-l3-switch`)
 
-![EtherChannel Summary](etherchannel_summary.png)
+![EtherChannel Summary](R1_Etherchannel_Summary.png)
 
 ### 2. Layer 3 SVI Interfaces & Routing Table (`Core-l3-switch`)
 
-![Core IP Interface Brief](core_ip_int_brief.png)
+![Core IP Interface Brief](R1_Interface_Brief.png )
 
-![Core IP Route](core_ip_route.png)
+![Core IP Route](R1_IP_Route.png)
 
 ### 3. Access Switch VLAN & Trunk Verification
 
 #### Access-SW1 (`HR` — VLAN 10)
 
-![Access-SW1 VLAN Brief](sw1_vlan_brief.png)
+![Access-SW1 VLAN Brief](S1_VLAN_Brief.png)
 
-![Access-SW1 IP Interface Brief](sw1_ip_int_brief.png)
+![Access-SW1 IP Interface Brief](S1_Interface_Brief.png)
 
 #### Access-SW2 (`IT` — VLAN 20)
 
-![Access-SW2 VLAN Brief](sw2_vlan_brief.png)
+![Access-SW2 VLAN Brief](S2_VLAN_Brief.png)
 
-![Access-SW2 IP Interface Brief](sw2_ip_int_brief.png)
+![Access-SW2 IP Interface Brief](S2_Interface_Brief.png)
