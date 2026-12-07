@@ -40,7 +40,8 @@ Designed and deployed a three-tier redundant campus switching architecture featu
 
 ![Access-SW1 IP Interface Brief](S1_Interface_Brief.png)
 
-![Access-SW1 Interface Trunk] (S1_Trunk.png)
+![Trunk Verification](S1_Trunk.png)
+
 
 #### Access-SW2 (`IT` — VLAN 20)
 
