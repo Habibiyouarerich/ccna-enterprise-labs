@@ -40,11 +40,11 @@ Designed and deployed a core enterprise edge infrastructure on a **Cisco 2911 Ro
 
 ![DNS nslookup](nslookup.png)
 
-![Outbound Ping](ping.png)
+![Outbound Ping](Ping.png)
 
 ### 4. NTP Synchronization & Remote Syslog Forwarding
 
 ![NTP Status](Ntp_status.png)
 
-![Syslog Status](Loggin.png)
+![Syslog Status](Logging.png)
 EOF
